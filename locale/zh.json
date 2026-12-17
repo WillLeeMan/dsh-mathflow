@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "title": "MathFlow — 数学公式增强助手",
+    "description": "在当前聊天输入框中提供所见即所得的数学公式输入、图形化公式工具栏、AI 回复公式的智能复制还原、工程数学模板与本地公式收藏。无需手写 LaTeX，发送时自动序列化为标准 LaTeX。",
+    "detail": "docs/DETAIL.md"
+  },
+  "fx": {
+    "label": "MathFlow 数学公式输入",
+    "active": "MathFlow 公式输入已开启 · 点击收起（Esc）",
+    "open": "MathFlow 数学公式输入（Alt+= 快速插入公式）"
+  }
+}

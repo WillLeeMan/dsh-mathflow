@@ -1,0 +1,4 @@
+- insert:
+    - id: mathflow
+      name: "@local/mathflow"
+      config: {}

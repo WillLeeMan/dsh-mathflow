@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "title": "MathFlow — visual math input",
+    "description": "Adds a What-You-See-Is-What-You-Get formula editor to the chat composer, with a categorized formula palette, restoration of formulas copied from assistant replies, engineering templates, and local favorites. No LaTeX authoring is required; formulas are serialized to standard LaTeX on send.",
+    "detail": "docs/DETAIL.md"
+  },
+  "fx": {
+    "label": "MathFlow math input",
+    "active": "MathFlow is open · click to close (Esc)",
+    "open": "MathFlow math input (Alt+= to insert a formula)"
+  }
+}

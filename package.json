@@ -1,0 +1,77 @@
+{
+  "name": "@local/mathflow",
+  "version": "1.0.1",
+  "private": true,
+  "description": "MathFlow — 所见即所得数学公式输入、AI 回复公式还原与工程数学模板",
+  "author": "WillLeeMan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WillLeeMan/dsh-mathflow.git"
+  },
+  "homepage": "https://github.com/WillLeeMan/dsh-mathflow#readme",
+  "bugs": {
+    "url": "https://github.com/WillLeeMan/dsh-mathflow/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "dist/client.js",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs/*.md",
+    "docs/screenshots/*.png",
+    "src",
+    "scripts/build.mjs",
+    "test",
+    "tsconfig.json",
+    "vitest.config.ts",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@lexical/history": "^0.54.0",
+    "@lexical/plain-text": "^0.54.0",
+    "@lexical/react": "^0.54.0",
+    "@lexical/utils": "^0.54.0",
+    "katex": "^0.19.1",
+    "lexical": "^0.54.0",
+    "mathlive": "^0.111.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
